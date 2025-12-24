@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*_executed.ipynb
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (uncomment if you don't want to track data files)
+# *.csv
+# *.xlsx
+# *.json
+
+# Model files (uncomment if models are large)
+# *.pkl
+# *.joblib
+# *.h5
+# *.hdf5
+
+# Output files
+*.log
+outputs/*
+!outputs/.gitkeep
+figures/*
+!figures/.gitkeep
+results/*
+!results/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Results summary (can be regenerated)
+results_summary.json

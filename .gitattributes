@@ -1,0 +1,6 @@
+# Git attributes for Flight Delay Prediction Project
+# Author: Anant Shukla, Civil Engineering Department, IIT Roorkee
+
+*.ipynb filter=nb-clean
+*.ipynb diff=ipynb
+
